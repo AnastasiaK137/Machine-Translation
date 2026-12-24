@@ -21,29 +21,6 @@ https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/ph
 
 ## Лабораторная работа №4. Оценка качества машинного перевода: BLEU, chrF, COMET, MQM и постредактирование
 
-**Ссылка на Collab:** # Machine-Translation
-Репозиторий с лабораторными работами по курсу «Основы машинного перевода».
-Выполнила: **Конухова Анастасия Александровна**, группа **ИНФА-221**.
-
-## Предметная область
-**«Атомная энергетика и реакторные технологии»**.
-Глоссарий и корпус параллельных текстов составлены самостоятельно на основе глоссариев МАГАТЭ (IAEA Safety Glossary).
-
-Источники:
-https://www.iaea.org/publications/15176/iaea-safeguards-glossary
-https://www.iaea.org/publications/11098/iaea-safety-glossary-2018-edition
-https://www.iaea.org/resources/databases/inis/thesaurus
-https://www.iaea.org/ru/bulletin/60-2
-https://www.iaea.org/ru/bulletin/64-3
-https://www.iaea.org/ru/bulletin/58-4
-https://www.iaea.org/ru/bulletin/46-1
-https://www.iaea.org/bulletin/60-4
-https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/physics-of-nuclear-energy
-
----
-
-## Лабораторная работа №4. Оценка качества машинного перевода: BLEU, chrF, COMET, MQM и постредактирование
-
 **Ссылка на Collab:** https://colab.research.google.com/drive/ваша_ссылка_на_ЛР4
 
 **Цель:** построить воспроизводимый процесс оценки качества машинного перевода, объединяющий автоматические метрики, экспертную разметку MQM и измерение трудозатрат на постредактирование (MTPE), и выбрать итоговый производственный процесс перевода учебного модуля.
